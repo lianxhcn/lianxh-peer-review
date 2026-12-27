@@ -1,0 +1,6 @@
+interface:
+  display_name: "论文独立模拟外审"
+  short_description: "三位 AI 审稿人各自读同稿、独立验算，收齐原文后核查分歧和投稿风险"
+  default_prompt: "请用 $lianxh-peer-review 对当前论文做三人独立模拟外审。让每位从相同的匿名稿自行判断，收齐原文后再核查关键证据。先不改稿。"
+policy:
+  allow_implicit_invocation: true

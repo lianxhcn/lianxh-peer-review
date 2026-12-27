@@ -1,0 +1,6 @@
+interface:
+  display_name: "论文独立模拟外审"
+  short_description: "三位独立 AI 审稿人各自通读同一篇论文，收齐原文后核查证据和分歧"
+  default_prompt: "请用论文独立模拟外审技能对当前稿件做三人外审。保留三份原文，收齐后核查关键证据，先不改稿。"
+policy:
+  allow_implicit_invocation: true
